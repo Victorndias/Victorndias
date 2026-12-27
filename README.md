@@ -15,7 +15,7 @@
 <details>
   <summary>👨‍💻 Mais sobre me</summary>
 
-  - 💬 Tenho 24 anos e atualmente moro no Brasil. Tenho experiência com C e Javascript.
+  - 💬 Tenho 26 anos. Tenho experiência com Java e aprendendo GDScript.
 
   - ⚡ Gosto de ler, que seja um bom livro, mangá ou quadrinhos, além de assistir filmes e jogar! Acredito que nossos interesses pessoais contribuem para uma percepção mais apurada das coisas e para a resolução de problemas.
 </details>
